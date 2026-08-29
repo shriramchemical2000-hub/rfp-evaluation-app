@@ -98,11 +98,12 @@ def run_batch_evaluation(supplier_inputs: list[dict], client=None,
         # Step 9: persist --------------------------------------------------
         notify("Persisting results to SQLite...")
         for r in ranked_results:
+            r["tie_break_note"] = _tie_break_note(r, ranked_results)
             result_detail = {
                 "criterion_detail": r["criterion_detail"],
                 "risks": r["risks"],
                 "overall_summary": r["overall_summary"],
-                "tie_break_note": _tie_break_note(r, ranked_results),
+                "tie_break_note": r["tie_break_note"],
             }
             database.save_supplier_result(
                 rfp_run_id=rfp_run_id,
