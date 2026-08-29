@@ -1,0 +1,307 @@
+{
+  "rfp_run_id": "55529837-ed99-4074-9d71-e04587b71a27",
+  "results": [
+    {
+      "supplier_name": "NexaWorks",
+      "absolute_score": 78.0,
+      "ppi": 84.8889,
+      "submission_date": "2026-08-09",
+      "experience_rating": 8.5,
+      "final_rank": 1,
+      "criterion_detail": [
+        {
+          "criterion_id": 1,
+          "criterion_name": "Technical Capability",
+          "score": 7.0,
+          "max_score": 10,
+          "justification": "Solid pre-built ERP connectors and documented API.",
+          "evidence": "Proposed Solution section, SAP PM/Oracle EAM connectors",
+          "weight": 0.3,
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_pct": 77.7778
+        },
+        {
+          "criterion_id": 2,
+          "criterion_name": "Implementation Plan",
+          "score": 9.0,
+          "max_score": 10,
+          "justification": "Most detailed plan in the batch: RACI, weekly checkpoints, named roles.",
+          "evidence": "Timeline section, RACI and steering checkpoint bullets",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_pct": 100.0
+        },
+        {
+          "criterion_id": 3,
+          "criterion_name": "Commercial Value",
+          "score": 7.0,
+          "max_score": 10,
+          "justification": "Mid-range pricing with clear year-1 total and scope assumptions.",
+          "evidence": "Price table, Year 1 total $235,000",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_pct": 77.7778
+        },
+        {
+          "criterion_id": 4,
+          "criterion_name": "Security & Compliance",
+          "score": 8.0,
+          "max_score": 10,
+          "justification": "ISO 27001 and SOC 2 with a jointly maintained risk register.",
+          "evidence": "Security section, risk register bullet",
+          "weight": 0.2,
+          "benchmark": 10.0,
+          "gap": -2.0,
+          "relative_pct": 80.0
+        },
+        {
+          "criterion_id": 5,
+          "criterion_name": "Support & Experience",
+          "score": 9.0,
+          "max_score": 10,
+          "justification": "Strongest support model: named CSM, hypercare, six comparable clients.",
+          "evidence": "Support section, hypercare and reference bullets",
+          "weight": 0.1,
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_pct": 100.0
+        }
+      ],
+      "risks": [
+        "None specifically flagged beyond standard integration risk."
+      ],
+      "overall_summary": "Balanced, well-documented proposal with the strongest implementation and support plan."
+    },
+    {
+      "supplier_name": "Apex Systems",
+      "absolute_score": 76.0,
+      "ppi": 82.4445,
+      "submission_date": "2026-08-10",
+      "experience_rating": 8.0,
+      "final_rank": 2,
+      "criterion_detail": [
+        {
+          "criterion_id": 1,
+          "criterion_name": "Technical Capability",
+          "score": 9.0,
+          "max_score": 10,
+          "justification": "Detailed microservices architecture with strong scalability evidence.",
+          "evidence": "Proposed Solution section, Kubernetes/scaling bullet",
+          "weight": 0.3,
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_pct": 100.0
+        },
+        {
+          "criterion_id": 2,
+          "criterion_name": "Implementation Plan",
+          "score": 7.0,
+          "max_score": 10,
+          "justification": "Clear phased timeline with named team roles, moderate 22-week duration.",
+          "evidence": "Timeline section, weeks 1-22 breakdown",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_pct": 77.7778
+        },
+        {
+          "criterion_id": 3,
+          "criterion_name": "Commercial Value",
+          "score": 5.0,
+          "max_score": 10,
+          "justification": "Highest priced option; pricing is clear but less competitive.",
+          "evidence": "Price table, Year 1 total $301,000",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": -4.0,
+          "relative_pct": 55.5556
+        },
+        {
+          "criterion_id": 4,
+          "criterion_name": "Security & Compliance",
+          "score": 9.0,
+          "max_score": 10,
+          "justification": "ISO 27001 and SOC 2 Type II with named pen-testing cadence.",
+          "evidence": "Security section, certifications and pen-test bullet",
+          "weight": 0.2,
+          "benchmark": 10.0,
+          "gap": -1.0,
+          "relative_pct": 90.0
+        },
+        {
+          "criterion_id": 5,
+          "criterion_name": "Support & Experience",
+          "score": 7.0,
+          "max_score": 10,
+          "justification": "24/7 support with 1-hour SLA and relevant past projects cited.",
+          "evidence": "Support section, SLA and prior client mention",
+          "weight": 0.1,
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_pct": 77.7778
+        }
+      ],
+      "risks": [
+        "Legacy SCADA historian integration may need a custom adapter."
+      ],
+      "overall_summary": "Technically strong and secure proposal at the highest price point in the batch."
+    },
+    {
+      "supplier_name": "Orbit Digital",
+      "absolute_score": 58.0,
+      "ppi": 62.2222,
+      "submission_date": "2026-08-11",
+      "experience_rating": 8.5,
+      "final_rank": 3,
+      "criterion_detail": [
+        {
+          "criterion_id": 1,
+          "criterion_name": "Technical Capability",
+          "score": 6.0,
+          "max_score": 10,
+          "justification": "Adequate feature set but less technical depth than competitors.",
+          "evidence": "Proposed Solution section, module list",
+          "weight": 0.3,
+          "benchmark": 9.0,
+          "gap": -3.0,
+          "relative_pct": 66.6667
+        },
+        {
+          "criterion_id": 2,
+          "criterion_name": "Implementation Plan",
+          "score": 0.0,
+          "max_score": 10,
+          "justification": "Not returned by LLM - defaulted by validation tool.",
+          "evidence": "",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": -9.0,
+          "relative_pct": 0.0
+        },
+        {
+          "criterion_id": 3,
+          "criterion_name": "Commercial Value",
+          "score": 6.0,
+          "max_score": 10,
+          "justification": "Reasonable mid-range estimate, but marked preliminary.",
+          "evidence": "Price table, estimated Year 1 total $188,000",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": -3.0,
+          "relative_pct": 66.6667
+        },
+        {
+          "criterion_id": 4,
+          "criterion_name": "Security & Compliance",
+          "score": 10.0,
+          "max_score": 10,
+          "justification": "Mentions industry-standard practices but gives no certification detail.",
+          "evidence": "Security section, generic statement",
+          "weight": 0.2,
+          "benchmark": 10.0,
+          "gap": 0.0,
+          "relative_pct": 100.0
+        },
+        {
+          "criterion_id": 5,
+          "criterion_name": "Support & Experience",
+          "score": 8.0,
+          "max_score": 10,
+          "justification": "Strong track record with 40+ customers and five references offered.",
+          "evidence": "Support section, customer count and references",
+          "weight": 0.1,
+          "benchmark": 9.0,
+          "gap": -1.0,
+          "relative_pct": 88.8889
+        }
+      ],
+      "risks": [
+        "Integration approach not finalized, creating schedule uncertainty."
+      ],
+      "overall_summary": "Experienced vendor but the proposal lacks technical and security specificity."
+    },
+    {
+      "supplier_name": "BrightPath Tech",
+      "absolute_score": 55.0,
+      "ppi": 60.4445,
+      "submission_date": "2026-08-12",
+      "experience_rating": 4.5,
+      "final_rank": 4,
+      "criterion_detail": [
+        {
+          "criterion_id": 1,
+          "criterion_name": "Technical Capability",
+          "score": 5.0,
+          "max_score": 10,
+          "justification": "Simple SaaS tool with limited integration depth (CSV-based).",
+          "evidence": "Proposed Solution section, CSV import/export bullet",
+          "weight": 0.3,
+          "benchmark": 9.0,
+          "gap": -4.0,
+          "relative_pct": 55.5556
+        },
+        {
+          "criterion_id": 2,
+          "criterion_name": "Implementation Plan",
+          "score": 6.0,
+          "max_score": 10,
+          "justification": "Fast 6-week timeline but thin on staffing detail.",
+          "evidence": "Timeline section, 6-week plan",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": -3.0,
+          "relative_pct": 66.6667
+        },
+        {
+          "criterion_id": 3,
+          "criterion_name": "Commercial Value",
+          "score": 9.0,
+          "max_score": 10,
+          "justification": "Lowest total cost by a wide margin, clearly broken down.",
+          "evidence": "Price table, Year 1 total $66,000",
+          "weight": 0.2,
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_pct": 100.0
+        },
+        {
+          "criterion_id": 4,
+          "criterion_name": "Security & Compliance",
+          "score": 3.0,
+          "max_score": 10,
+          "justification": "No completed certifications or pen-testing; SOC 2 only in progress.",
+          "evidence": "Security section, SOC 2 in-progress statement",
+          "weight": 0.2,
+          "benchmark": 10.0,
+          "gap": -7.0,
+          "relative_pct": 30.0
+        },
+        {
+          "criterion_id": 5,
+          "criterion_name": "Support & Experience",
+          "score": 4.0,
+          "max_score": 10,
+          "justification": "Limited relevant experience with only one small reference customer.",
+          "evidence": "Support section, single warehousing reference",
+          "weight": 0.1,
+          "benchmark": 9.0,
+          "gap": -5.0,
+          "relative_pct": 44.4444
+        }
+      ],
+      "risks": [
+        "No completed security certification.",
+        "Limited experience at Meridian's scale."
+      ],
+      "overall_summary": "Lowest-cost, fastest option but materially weaker on security and experience."
+    }
+  ],
+  "warnings": [
+    "LLM output was not pure JSON; recovered a JSON object from surrounding text.",
+    "Score for criterion_id 4 ('Security & Compliance') on 'Orbit Digital' was out of range and clipped to 10.0.",
+    "LLM did not return criterion_id 2 ('Implementation Plan') for 'Orbit Digital'; defaulted to score 0."
+  ]
+}
