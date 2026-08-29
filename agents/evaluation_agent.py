@@ -11,10 +11,13 @@ Uses the Google Gemini API (google-genai SDK) with JSON-mode structured output.
 
 import json
 import os
+import time
 from google import genai
 from google.genai import types
 
 MODEL_NAME = os.environ.get("RFP_GEMINI_MODEL", "gemini-3.6-flash")
+MAX_RETRIES = 3
+RETRY_BASE_DELAY_SECONDS = 2
 
 SYSTEM_PROMPT = """You are an impartial procurement evaluation assistant.
 You will be given the full text of ONE supplier's RFP proposal and a list of
@@ -108,17 +111,30 @@ def evaluate_supplier(supplier_name: str, proposal_text: str, active_criteria: l
 def evaluate_supplier_safe(supplier_name: str, proposal_text: str, active_criteria: list[dict],
                             client: "genai.Client | None" = None) -> str:
     """
-    Same as evaluate_supplier, but never raises - on any API error it
+    Same as evaluate_supplier, but never raises. Transient errors (e.g. the
+    model being temporarily overloaded - HTTP 503/429) are retried a few
+    times with exponential backoff before giving up. On final failure it
     returns a JSON string describing the failure so the Validation Tool
     can normalize it into a defaulted, warning-flagged scorecard instead
     of crashing the whole batch run.
     """
-    try:
-        return evaluate_supplier(supplier_name, proposal_text, active_criteria, client)
-    except Exception as e:  # noqa: BLE001 - deliberately broad, this is a resilience boundary
-        return json.dumps({
-            "supplier_name": supplier_name,
-            "criteria": [],
-            "risks": [f"LLM call failed: {e}"],
-            "overall_summary": "Evaluation could not be completed due to an API error.",
-        })
+    TRANSIENT_MARKERS = ["UNAVAILABLE", "RESOURCE_EXHAUSTED", "429", "500", "503", "DEADLINE_EXCEEDED"]
+
+    last_error: Exception | None = None
+    for attempt in range(MAX_RETRIES):
+        try:
+            return evaluate_supplier(supplier_name, proposal_text, active_criteria, client)
+        except Exception as e:  # noqa: BLE001 - deliberately broad, this is a resilience boundary
+            last_error = e
+            is_transient = any(marker in str(e) for marker in TRANSIENT_MARKERS)
+            if is_transient and attempt < MAX_RETRIES - 1:
+                time.sleep(RETRY_BASE_DELAY_SECONDS * (2 ** attempt))
+                continue
+            break
+
+    return json.dumps({
+        "supplier_name": supplier_name,
+        "criteria": [],
+        "risks": [f"LLM call failed after {MAX_RETRIES} attempt(s): {last_error}"],
+        "overall_summary": "Evaluation could not be completed due to an API error.",
+    })
